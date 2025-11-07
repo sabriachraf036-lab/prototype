@@ -1,0 +1,112 @@
+
+[
+     {
+    "id": 3,
+    "chapitre": "Génétique",
+    "question": "Lors d’un croisement entre deux individus hétérozygotes (Aa x Aa), quelle est la proportion attendue des génotypes dans la descendance ?",
+    "choix": ["100% Aa", "50% Aa et 50% aa", "25% AA, 50% Aa, 25% aa", "50% AA, 50% Aa"],
+    "reponse": "25% AA, 50% Aa, 25% aa"
+  },
+  {
+    "id": 4,
+    "chapitre": "Génétique",
+    "question": "Quel est le rôle de l’ARN messager (ARNm) dans la cellule ?",
+    "choix": [
+      "Transporter des acides aminés",
+      "Porter le code génétique du noyau au cytoplasme",
+      "Assembler les ribosomes",
+      "Former les membranes cellulaires"
+    ],
+    "reponse": "Porter le code génétique du noyau au cytoplasme"
+  },
+  {
+    "id": 5,
+    "chapitre": "Génétique",
+    "question": "Lors de la réplication de l’ADN, l’enzyme ADN polymérase :",
+    "choix": [
+      "Coupe les liaisons hydrogène entre les bases",
+      "Assemble les nucléotides complémentaires sur un brin matrice",
+      "Transcrit l’ADN en ARN",
+      "Traduit le code génétique en protéines"
+    ],
+    "reponse": "Assemble les nucléotides complémentaires sur un brin matrice"
+  },
+    {
+    "id": 6,
+    "chapitre": "Immunologie",
+    "question": "Quel est le rôle des macrophages dans la réponse immunitaire ?",
+    "choix": [
+      "Produire des anticorps",
+      "Phagocyter les agents pathogènes",
+      "Activer la méiose",
+      "Synthétiser les antigènes"
+    ],
+    "reponse": "Phagocyter les agents pathogènes"
+  },
+  {
+    "id": 7,
+    "chapitre": "Immunologie",
+    "question": "Les anticorps sont produits par :",
+    "choix": ["Les lymphocytes B", "Les macrophages", "Les lymphocytes T", "Les plaquettes"],
+    "reponse": "Les lymphocytes B"
+  },
+  {
+    "id": 8,
+    "chapitre": "Immunologie",
+    "question": "Lors d’une vaccination, on introduit dans le corps :",
+    "choix": [
+      "Des anticorps actifs",
+      "Des antigènes atténués ou inactivés",
+      "Des virus vivants dangereux",
+      "Des antibiotiques naturels"
+    ],
+    "reponse": "Des antigènes atténués ou inactivés"
+  },
+     {
+    "id": 9,
+    "chapitre": "Photosynthèse",
+    "question": "Quel est le principal produit organique issu de la photosynthèse ?",
+    "choix": ["Le dioxygène", "Le glucose", "Le dioxyde de carbone", "L’eau"],
+    "reponse": "Le glucose"
+  },
+  {
+    "id": 10,
+    "chapitre": "Photosynthèse",
+    "question": "La photosynthèse se déroule dans :",
+    "choix": ["Le noyau", "Le cytoplasme", "Les chloroplastes", "Les mitochondries"],
+    "reponse": "Les chloroplastes"
+  },
+  {
+    "id": 11,
+    "chapitre": "Respiration cellulaire",
+    "question": "Lors de la respiration cellulaire, le glucose est dégradé pour produire :",
+    "choix": ["De l’ATP", "Du CO₂ uniquement", "Des protéines", "Des acides aminés"],
+    "reponse": "De l’ATP"
+  },
+  {
+    "id": 12,
+    "chapitre": "Écologie",
+    "question": "Dans une chaîne alimentaire, les producteurs sont :",
+    "choix": [
+      "Les animaux herbivores",
+      "Les plantes vertes et les algues",
+      "Les décomposeurs",
+      "Les carnivores"
+    ],
+    "reponse": "Les plantes vertes et les algues"
+  },
+  {
+    "id": 13,
+    "chapitre": "Écologie",
+    "question": "Le recyclage de la matière organique est assuré principalement par :",
+    "choix": ["Les producteurs", "Les décomposeurs", "Les herbivores", "Les prédateurs"],
+    "reponse": "Les décomposeurs"
+  },
+  {
+    "id": 14,
+    "chapitre": "Écologie",
+    "question": "Quel gaz est principalement responsable de l’effet de serre ?",
+    "choix": ["L’oxygène", "Le dioxyde de carbone", "L’azote", "L’hélium"],
+    "reponse": "Le dioxyde de carbone"
+  }
+]

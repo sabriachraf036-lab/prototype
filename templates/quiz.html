@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <title>Document</title>
+</head>
+<body>
+    
+
+<form action="{{ url_for('result') }}" method="post">
+  {% for q in questions %}
+    <h3>{{ loop.index }}. {{ q.question }}</h3>
+    {% for c in q.choix %}
+      <input type="radio" name="{{ q.id }}" value="{{ c }}" required> {{ c }}<br>
+    {% endfor %}
+  {% endfor %}
+  <button type="submit">Soumettre</button>
+</form>
+    
+</body>
+</html>
